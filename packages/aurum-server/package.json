@@ -25,7 +25,7 @@
     "dependencies": {
         "@aurumjs/remote": "^0.10.0",
         "@aurumjs/streams": "^0.10.0",
-        "ws": "^7.3.1"
+        "ws": "^7.5.14"
     },
     "devDependencies": {
         "@types/node": "^14.14.41",
